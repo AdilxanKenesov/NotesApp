@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "361018624913",
+    "project_id": "notes-78de0",
+    "storage_bucket": "notes-78de0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:361018624913:android:774eebdec4140910bd2830",
+        "android_client_info": {
+          "package_name": "uz.gita.notesapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNqE5XXflrmPtT4TAUA99GbG5IKBfiX-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

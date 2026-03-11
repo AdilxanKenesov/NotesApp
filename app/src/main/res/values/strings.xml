@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Notes App</string>
+    <!-- google-services.json qo'shilganda bu avtomatik override bo'ladi -->
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID</string>
+</resources>

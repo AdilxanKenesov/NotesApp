@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Shadow -->
+    <path
+        android:fillColor="#F3F4F6"
+        android:pathData="M20,100 Q20,108 30,108 L90,108 Q100,108 100,100 L100,30 Q100,22 90,22 L70,22 L70,30 Q70,38 62,38 L20,38 Z" />
+
+    <!-- Back note -->
+    <path
+        android:fillColor="#E5E7EB"
+        android:pathData="M16,96 Q16,104 26,104 L86,104 Q96,104 96,96 L96,26 Q96,18 86,18 L66,18 L66,26 Q66,34 58,34 L16,34 Z" />
+
+    <!-- Fold -->
+    <path
+        android:fillColor="#D1D5DB"
+        android:pathData="M66,18 L66,26 Q66,34 74,34 L96,34 Z" />
+
+    <!-- Front note -->
+    <path
+        android:fillColor="#F9FAFB"
+        android:pathData="M10,90 Q10,98 20,98 L80,98 Q90,98 90,90 L90,20 Q90,12 80,12 L60,12 L60,20 Q60,28 52,28 L10,28 Z" />
+
+    <!-- Fold front -->
+    <path
+        android:fillColor="#E5E7EB"
+        android:pathData="M60,12 L60,20 Q60,28 68,28 L90,28 Z" />
+
+    <!-- Lines -->
+    <path
+        android:strokeColor="#D1D5DB"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M24,44 L70,44" />
+    <path
+        android:strokeColor="#D1D5DB"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M24,56 L70,56" />
+    <path
+        android:strokeColor="#D1D5DB"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M24,68 L54,68" />
+
+    <!-- Plus circle -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M90,75m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M99,74h-8v-8h-2v8h-8v2h8v8h2v-8h8z" />
+</vector>
